@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data (too large, users generate their own)
+*.parquet
+*.csv
+*.json
+!docker/**/*.json
+data/store/
+klines_data.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Docker
+docker/stock-updater/.full_download_done
+
+# Temp
+*.tmp
+*.temp
+charts_temp.png
+benchmark_temp.png
+heatmap_temp.png
+dist_temp.png
+
+# Secrets
+.env
+*.key
+*.pem
+ssh.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code (personal config)
+.claude/settings.local.json
+.claude/worktrees/
+memory/
+
+# Trading records (personal)
+交割单/
+Portfolio*.md
+Trade_Analysis_Report.md

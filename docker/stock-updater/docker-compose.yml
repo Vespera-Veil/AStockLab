@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  stock-updater:
+    image: stock-data-updater:latest
+    container_name: stock-data-updater
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Shanghai
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # NAS Raid5 数据目录: 存放所有K线Parquet文件
+      - /mnt/data_md0/Stock_Backtesting:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
